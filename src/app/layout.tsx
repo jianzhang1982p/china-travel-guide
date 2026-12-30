@@ -80,7 +80,31 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <header className="sign">
+          <a className="brand" href="/">
+            <b>China Travel Guide</b> <span className="serif">中国旅行指南</span>
+          </a>
+          <nav>
+            <a href="/visa">Visa-free entry</a>
+            <a href="/payment/how-to-setup-alipay">Alipay</a>
+            <a href="/payment/wechat-pay-foreigners">WeChat Pay</a>
+            <a href="/internet/best-esim-for-china">eSIM</a>
+            <a href="/transport/high-speed-rail-booking">High-speed rail</a>
+          </nav>
+        </header>
+        {children}
+        <footer className="site-foot">
+          <span className="zh">一路平安</span>
+          <nav>
+            <a href="/visa">Visa</a>
+            <a href="/privacy">Privacy</a>
+            <a href="/disclaimer">Disclaimer</a>
+            <a href="mailto:feedback@thechinatravelguide.com">feedback@thechinatravelguide.com</a>
+          </nav>
+          <span>China Travel Guide — written from Hainan, updated December 2026</span>
+        </footer>
+      </body>
     </html>
   )
 }
