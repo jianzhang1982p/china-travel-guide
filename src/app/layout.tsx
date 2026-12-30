@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import './globals.css'
+import { Analytics } from '@vercel/analytics/next'
 
 export const metadata: Metadata = {
   title: {
@@ -104,6 +105,7 @@ export default function RootLayout({
           </nav>
           <span>China Travel Guide — written from Hainan, updated December 2026</span>
         </footer>
+        <Analytics />
       </body>
     </html>
   )
