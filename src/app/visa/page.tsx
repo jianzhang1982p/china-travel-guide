@@ -218,6 +218,43 @@ export default function VisaPage() {
         </div>
       </section>
 
+      {/* Hainan Visa-Free */}
+      <section className="py-16 px-6">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl font-bold text-gray-800 mb-8">🏝️ Hainan Visa-Free Entry (30 Days)</h2>
+
+          <div className="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <p className="text-gray-700 mb-6 text-lg">
+              Hainan runs its own visa-free scheme: citizens of eligible countries holding ordinary passports can enter through Hainan's open ports and stay <strong>visa-free for up to 30 days</strong> within Hainan Province, for tourism, business, visits, exhibitions, medical treatment, sports events and other short-term activities.
+            </p>
+
+            <div className="bg-green-50 border-l-4 border-green-500 p-6 rounded-lg mb-6">
+              <h3 className="font-bold text-green-800 text-xl mb-3">🆕 Update: Expanded to 81 Countries (from December 18, 2026)</h3>
+              <p className="text-gray-700">
+                From <strong>December 18, 2026</strong>, 20 more countries (including Moldova and Laos) were added, bringing the Hainan visa-free list to <strong>81 countries</strong> — 41 in Europe, 17 in Asia, 11 in the Americas, 9 in Oceania and 3 in Africa. Combined with China's nationwide visa-free policies, citizens of 108 countries in total can now enter Hainan without a visa.
+              </p>
+            </div>
+
+            <div className="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg mb-6">
+              <h3 className="font-bold text-blue-800 text-xl mb-3">✈️ New Route via Guangzhou Baiyun Airport (from February 1, 2027)</h3>
+              <p className="text-gray-700 mb-3">
+                From <strong>February 1, 2027</strong>, travelers eligible for the Hainan visa-free scheme no longer have to fly directly into Hainan. You can first land at <strong>Guangzhou Baiyun International Airport</strong>, complete entry formalities there, then take a domestic flight to Hainan <strong>within 24 hours</strong>, and stay visa-free in Hainan for up to 30 days.
+              </p>
+              <p className="text-gray-700">
+                On the way out, you can either depart directly from Hainan, or transit back through Guangzhou Baiyun Airport and leave China within 24 hours. With Guangzhou's wide international network, this opens up many more flight options for reaching Hainan.
+              </p>
+            </div>
+
+            <p className="text-sm text-gray-600">
+              Source:{' '}
+              <a href="https://sg.china-embassy.gov.cn/lsfw_0/zytz/202612/t20261221_12083259.htm" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">
+                Chinese Embassy in Singapore — National Immigration Administration measures for Hainan Free Trade Port (December 21, 2026)
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Official Resources */}
       <section className="py-16 px-6">
         <div className="max-w-4xl mx-auto">
@@ -255,7 +292,7 @@ export default function VisaPage() {
             
             <div className="mt-8 p-4 bg-yellow-600/20 rounded-lg border border-yellow-600">
               <p className="text-sm text-yellow-200">
-                <strong>⚠️ Important:</strong> Visa policies can change frequently. Always verify with official sources before traveling. Information last updated: April 2026.
+                <strong>⚠️ Important:</strong> Visa policies can change frequently. Always verify with official sources before traveling. Information last updated: December 2026.
               </p>
             </div>
           </div>
@@ -267,7 +304,7 @@ export default function VisaPage() {
         <div className="max-w-4xl mx-auto text-center">
           <a href="/" className="text-blue-400 hover:underline">← Back to Home</a>
           <p className="text-gray-500 text-sm mt-8">
-            Last updated: April 2026 | Made with ❤️ for travelers
+            Last updated: December 2026 | Made with ❤️ for travelers
           </p>
         </div>
       </footer>
