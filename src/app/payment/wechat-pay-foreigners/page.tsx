@@ -109,6 +109,48 @@ export default function WeChatPayPage() {
         </div>
       </section>
 
+      {/* TenPayGo Alternative */}
+      <section className="py-16 px-6 bg-green-50">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl font-bold text-gray-800 mb-8">🆕 Easier Alternative: TenPayGo</h2>
+          <div className="bg-white rounded-xl shadow-lg p-6">
+            <p className="text-gray-700 mb-4">
+              TenPayGo is a payment app developed by the Weixin Pay team specifically for
+              international visitors to China. Instead of verifying a full WeChat account,
+              you register with just an email address — no Chinese bank account needed.
+            </p>
+            <ul className="space-y-3 text-gray-700 mb-4">
+              <li className="flex items-start gap-3">
+                <span className="text-green-500 mt-1">✓</span>
+                <div>
+                  <p className="font-medium">Pay with what you already have</p>
+                  <p className="text-sm text-gray-600">Add a supported international bank card, Apple Pay, or one of 60 overseas e-wallets from 16 countries and regions, including PayPal and ShopeePay.</p>
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-green-500 mt-1">✓</span>
+                <div>
+                  <p className="font-medium">Same QR codes as WeChat Pay</p>
+                  <p className="text-sm text-gray-600">Scan a merchant&apos;s Weixin Pay QR code, or show your in-app payment code to be scanned. Wherever Weixin Pay is accepted, TenPayGo is accepted.</p>
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-green-500 mt-1">✓</span>
+                <div>
+                  <p className="font-medium">Made for everyday spending</p>
+                  <p className="text-sm text-gray-600">Meals, shopping, local transport, hotel services and attraction tickets during your stay — plus built-in AI translation for menus and face-to-face conversations.</p>
+                </div>
+              </li>
+            </ul>
+            <p className="text-gray-700">
+              If WeChat Pay verification gives you trouble, TenPayGo is worth setting up as
+              your main or backup option before you fly. Learn more at the{' '}
+              <a href="https://www.tenpaygo.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-semibold underline">official TenPayGo site</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Alipay vs WeChat Pay Comparison */}
       <section className="py-16 px-6 bg-gray-50">
         <div className="max-w-4xl mx-auto">

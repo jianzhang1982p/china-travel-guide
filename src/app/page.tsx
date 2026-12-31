@@ -129,7 +129,8 @@ export default function Home() {
       {/* Payment detail */}
       <section className="wrap" id="payment">
         <h2>Payment in China<span className="zh">支付</span></h2>
-        <p className="intro">Two apps cover almost everything. Set both up at home, while your
+        <p className="intro">Two apps cover almost everything — plus TenPayGo, a newer
+        email-signup option from the Weixin Pay team. Set them up at home, while your
         home SIM still receives verification texts reliably.</p>
         <div className="cols">
           <div className="panel">
@@ -160,6 +161,40 @@ export default function Home() {
             <div className="tip"><b>Tip:</b> Some users report needing a Chinese bank card first.
             Bind your foreign bank card before arriving in China, just to be safe.</div>
             <a className="guide-link" href="/payment/wechat-pay-foreigners">Full WeChat Pay guide →</a>
+          </div>
+        </div>
+        <div className="cols">
+          <div className="panel seal-top">
+            <h3>TenPayGo<span className="zh">微信支付国际版</span></h3>
+            <p className="note">Built by the Weixin Pay team for short visits — sign up with
+            just an email address, no Chinese bank account needed.</p>
+            <ol>
+              <li>Download TenPayGo and register with your email</li>
+              <li>Add an international bank card, Apple Pay, or a supported overseas
+              e-wallet (60 wallets from 16 countries and regions, including PayPal
+              and ShopeePay)</li>
+              <li>Scan a merchant&rsquo;s Weixin Pay QR code, or show your in-app
+              payment code to be scanned</li>
+            </ol>
+            <div className="tip"><b>Good to know:</b> TenPayGo works wherever Weixin Pay
+            is accepted — meals, shopping, local transport, hotels and attraction
+            tickets. It also includes AI translation tools for menus and face-to-face
+            conversations.</div>
+            <a className="guide-link" href="https://www.tenpaygo.com" target="_blank" rel="noopener noreferrer">Official TenPayGo site →</a>
+          </div>
+          <div className="panel">
+            <h3>TenPayGo or WeChat Pay?</h3>
+            <p className="note">Same acceptance network, different setup.</p>
+            <ul>
+              <li><b>TenPayGo</b> — email signup, made for visitors; the simpler start
+              if WeChat verification gives you trouble.</li>
+              <li><b>WeChat Pay</b> — inside the WeChat app you may already use for
+              messaging, but foreigner verification can be trickier.</li>
+              <li><b>Alipay</b> — still the most English-friendly all-rounder for many
+              visitors.</li>
+            </ul>
+            <div className="tip"><b>Tip:</b> Set up at least two of the three before you
+            fly, so one failed verification never leaves you unable to pay.</div>
           </div>
         </div>
         <div className="cols">
