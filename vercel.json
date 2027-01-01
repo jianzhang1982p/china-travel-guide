@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/visa/144-hour-countries-list",
+      "destination": "/visa/240-hour-visa-free-transit",
+      "permanent": true
+    }
+  ]
+}

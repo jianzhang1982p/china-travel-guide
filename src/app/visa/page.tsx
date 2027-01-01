@@ -1,12 +1,12 @@
 import { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'China Visa-Free Policy 2026',
-  description: 'Complete guide to China visa-free transit policy for 2026. 144-hour visa-free transit for 54 countries, visa-free countries list, and requirements.',
-  keywords: ['China visa free', '144 hour visa free China', 'China transit visa', 'China visa policy 2026', 'China visa requirements'],
+  title: 'China Visa-Free Policy 2027',
+  description: 'Complete guide to China visa-free entry and transit policy for 2027. 240-hour visa-free transit for 57 countries, visa-free countries and requirements.',
+  keywords: ['China visa free', '240 hour visa free China', 'China transit visa', 'China visa policy 2027', 'China visa requirements'],
   openGraph: {
-    title: 'China Visa-Free Policy 2026 - Complete Guide',
-    description: 'Complete guide to China visa-free transit policy. 144-hour visa-free for 54 countries.',
+    title: 'China Visa-Free Policy 2027 - Complete Guide',
+    description: 'Complete guide to China visa-free transit policy. 240-hour visa-free transit for 57 countries.',
     url: 'https://thechinatravelguide.com/visa',
     type: 'website',
   },
@@ -27,7 +27,7 @@ export default function VisaPage() {
       {/* Visa-Free Countries */}
       <section className="py-16 px-6">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-gray-800 mb-8">✅ Visa-Free Countries (2026)</h2>
+          <h2 className="text-3xl font-bold text-gray-800 mb-8">✅ Visa-Free Countries (2027)</h2>
           
           <div className="bg-white rounded-xl shadow-lg p-8 mb-8">
             <p className="text-gray-700 mb-6">
@@ -103,23 +103,23 @@ export default function VisaPage() {
         </div>
       </section>
 
-      {/* 144-Hour Transit */}
+      {/* 240-Hour Transit */}
       <section className="py-16 px-6 bg-blue-50">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-gray-800 mb-8">⏱️ 144-Hour Transit Visa-Free</h2>
+          <h2 className="text-3xl font-bold text-gray-800 mb-8">⏱️ 240-Hour Transit Visa-Free</h2>
           
           <div className="bg-white rounded-xl shadow-lg p-8 mb-8">
             <p className="text-gray-700 mb-6 text-lg">
-              Citizens of <strong>54 countries</strong> can transit through China without a visa for up to <strong>144 hours (6 days)</strong>.
+              Citizens of <strong>57 countries</strong> can transit through China without a visa for up to <strong>240 hours (10 days)</strong>, entering through 65 designated ports in 24 provincial-level regions. This replaced the old 144-hour scheme.
             </p>
 
             <div className="bg-green-50 border-l-4 border-green-500 p-6 rounded-lg mb-6">
               <h3 className="font-bold text-green-800 text-xl mb-3">🌍 See Complete Countries List</h3>
               <p className="text-gray-700 mb-3">
-                Check if your country is eligible for 144-hour visa-free transit. Full list includes US, UK, Canada, Australia, all EU nations, and more.
+                Check if your country is eligible for 240-hour visa-free transit. The list includes the US, UK, Canada, Australia and most of Europe.
               </p>
-              <a href="/visa/144-hour-countries-list" className="text-green-700 hover:text-green-900 font-semibold inline-flex items-center gap-2">
-                View All 54 Countries →
+              <a href="/visa/240-hour-visa-free-transit" className="text-green-700 hover:text-green-900 font-semibold inline-flex items-center gap-2">
+                See the 57-Country List & Rules →
               </a>
             </div>
 
@@ -137,8 +137,8 @@ export default function VisaPage() {
               </div>
               <div className="border-2 border-blue-200 rounded-lg p-4">
                 <div className="text-3xl mb-2">3️⃣</div>
-                <h4 className="font-bold text-gray-800 mb-2">Same Region Entry/Exit</h4>
-                <p className="text-sm text-gray-600">Enter and exit from designated ports in the same region</p>
+                <h4 className="font-bold text-gray-800 mb-2">Designated Port Entry</h4>
+                <p className="text-sm text-gray-600">Enter through one of the 65 designated ports and stay within the permitted areas</p>
               </div>
             </div>
 
@@ -196,14 +196,14 @@ export default function VisaPage() {
                   <span className="flex-shrink-0 w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center font-bold">3</span>
                   <div>
                     <p className="font-semibold text-gray-800">Inform the officer</p>
-                    <p className="text-sm text-gray-600">Tell them you're using "144-hour visa-free transit"</p>
+                    <p className="text-sm text-gray-600">Tell them you're using "240-hour visa-free transit"</p>
                   </div>
                 </li>
                 <li className="flex gap-4">
                   <span className="flex-shrink-0 w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center font-bold">4</span>
                   <div>
                     <p className="font-semibold text-gray-800">Receive temporary entry permit</p>
-                    <p className="text-sm text-gray-600">Valid for 144 hours (6 days) from entry</p>
+                    <p className="text-sm text-gray-600">Valid for up to 240 hours (10 days), counted from 00:00 on the day after entry</p>
                   </div>
                 </li>
               </ol>
@@ -211,7 +211,7 @@ export default function VisaPage() {
 
             <div className="mt-6 bg-amber-50 border-l-4 border-amber-500 p-4">
               <p className="text-sm text-gray-700">
-                <strong>💡 Example:</strong> Flying from USA → Shanghai → Japan? You can stay in Shanghai/Jiangsu/Zhejiang for up to 6 days without a visa!
+                <strong>💡 Example:</strong> Flying from USA → Shanghai → Japan? You can stay in the permitted areas for up to 10 days without a visa!
               </p>
             </div>
           </div>
@@ -292,7 +292,7 @@ export default function VisaPage() {
             
             <div className="mt-8 p-4 bg-yellow-600/20 rounded-lg border border-yellow-600">
               <p className="text-sm text-yellow-200">
-                <strong>⚠️ Important:</strong> Visa policies can change frequently. Always verify with official sources before traveling. Information last updated: December 2026.
+                <strong>⚠️ Important:</strong> Visa policies can change frequently. Always verify with official sources before traveling. Information last updated: January 2027.
               </p>
             </div>
           </div>
@@ -304,7 +304,7 @@ export default function VisaPage() {
         <div className="max-w-4xl mx-auto text-center">
           <a href="/" className="text-blue-400 hover:underline">← Back to Home</a>
           <p className="text-gray-500 text-sm mt-8">
-            Last updated: December 2026 | Made with ❤️ for travelers
+            Last updated: January 2027 | Made with ❤️ for travelers
           </p>
         </div>
       </footer>

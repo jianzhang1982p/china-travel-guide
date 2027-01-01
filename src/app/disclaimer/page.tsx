@@ -21,7 +21,7 @@ export default function DisclaimerPage() {
           <section className="mb-8">
             <h2 className="text-xl font-semibold text-gray-800 mb-4">Visa & Immigration Information</h2>
             <p className="text-gray-600 mb-4">
-              Visa policies, 144-hour visa-free transit eligibility, and entry requirements can change at any time. 
+              Visa policies, 240-hour visa-free transit eligibility, and entry requirements can change at any time. 
               This app does not constitute legal or immigration advice.
             </p>
             <p className="text-gray-600">

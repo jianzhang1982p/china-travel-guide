@@ -1,12 +1,12 @@
 import { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'US Citizens China 144-Hour Visa-Free Transit Guide 2026',
-  description: 'Complete guide for US citizens visiting China with 144-hour visa-free transit. Requirements, eligible regions, application process, and step-by-step instructions.',
-  keywords: ['US citizens China visa free', '144 hour visa free transit China', 'American China transit visa', 'China visa for Americans', 'US passport China entry'],
+  title: 'US Citizens China 240-Hour Visa-Free Transit Guide 2027',
+  description: 'Complete guide for US citizens visiting China with 240-hour visa-free transit. Requirements, eligible ports and stay areas, application process, and step-by-step instructions.',
+  keywords: ['US citizens China visa free', '240 hour visa free transit China', 'American China transit visa', 'China visa for Americans', 'US passport China entry'],
   openGraph: {
-    title: 'US Citizens China 144-Hour Visa-Free Transit Guide 2026',
-    description: 'Complete guide for US citizens visiting China with 144-hour visa-free transit.',
+    title: 'US Citizens China 240-Hour Visa-Free Transit Guide 2027',
+    description: 'Complete guide for US citizens visiting China with 240-hour visa-free transit.',
     url: 'https://thechinatravelguide.com/visa/us-china-visa-free',
     type: 'website',
   },
@@ -19,27 +19,27 @@ export default function USChinaVisaFreePage() {
       <header className="bg-blue-700 text-white py-16 px-6">
         <div className="max-w-4xl mx-auto">
           <a href="/visa" className="text-white/80 hover:text-white mb-4 inline-block">← Back to Visa Guide</a>
-          <h1 className="text-4xl font-bold mb-4">🇺🇸 US Citizens: 144-Hour Visa-Free Transit</h1>
-          <p className="text-xl opacity-90">Stay in China for up to 6 days without a visa</p>
+          <h1 className="text-4xl font-bold mb-4">🇺🇸 US Citizens: 240-Hour Visa-Free Transit</h1>
+          <p className="text-xl opacity-90">Stay in China for up to 10 days without a visa</p>
         </div>
       </header>
 
-      {/* What is 144-Hour Transit */}
+      {/* What is 240-Hour Transit */}
       <section className="py-16 px-6">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-gray-800 mb-8">📋 What is 144-Hour Visa-Free Transit?</h2>
+          <h2 className="text-3xl font-bold text-gray-800 mb-8">📋 What is 240-Hour Visa-Free Transit?</h2>
           
           <div className="bg-white rounded-xl shadow-lg p-8 mb-8">
             <p className="text-gray-700 mb-6 text-lg">
-              US citizens can <strong>transit through China without a visa</strong> for up to <strong>144 hours (6 days)</strong> when traveling to a third country.
+              US citizens can <strong>transit through China without a visa</strong> for up to <strong>240 hours (10 days)</strong> when traveling to a third country.
             </p>
 
             <div className="bg-green-50 border-l-4 border-green-500 p-6 rounded-lg mb-6">
-              <h3 className="font-bold text-green-800 text-xl mb-3">🌍 54 Eligible Countries</h3>
+              <h3 className="font-bold text-green-800 text-xl mb-3">🌍 57 Eligible Countries</h3>
               <p className="text-gray-700 mb-3">
-                The 144-hour visa-free transit policy applies to citizens of <strong>54 countries</strong>, including the US, UK, Canada, Australia, EU nations, and more.
+                The 240-hour visa-free transit policy applies to citizens of <strong>57 countries</strong>, including the US, UK, Canada, Australia and most of Europe. It replaced the old 144-hour scheme.
               </p>
-              <a href="/visa/144-hour-countries-list" className="text-green-700 hover:text-green-900 font-semibold inline-flex items-center gap-2">
+              <a href="/visa/240-hour-visa-free-transit" className="text-green-700 hover:text-green-900 font-semibold inline-flex items-center gap-2">
                 View Complete List →
               </a>
             </div>
@@ -48,7 +48,7 @@ export default function USChinaVisaFreePage() {
               <h3 className="font-bold text-blue-800 text-xl mb-3">✅ Example Route:</h3>
               <p className="text-gray-700">
                 <strong>Los Angeles → Shanghai → Tokyo</strong><br/>
-                You can spend up to 6 days in Shanghai (and nearby cities like Hangzhou, Suzhou) without a Chinese visa!
+                You can spend up to 10 days in the permitted areas — Shanghai, Hangzhou and Suzhou included — without a Chinese visa!
               </p>
             </div>
 
@@ -56,8 +56,8 @@ export default function USChinaVisaFreePage() {
               <h3 className="font-bold text-amber-800 text-xl mb-3">⚠️ Important Rules:</h3>
               <ul className="text-gray-700 space-y-2">
                 <li>• You must be traveling to a <strong>third country</strong> (not returning to the US)</li>
-                <li>• Enter and exit from the <strong>same region</strong></li>
-                <li>• Stay cannot exceed 144 hours from entry</li>
+                <li>• Enter through one of the <strong>65 designated ports</strong> and stay within the permitted areas</li>
+                <li>• Stay cannot exceed 240 hours, counted from 00:00 on the day after entry</li>
               </ul>
             </div>
           </div>
@@ -90,7 +90,7 @@ export default function USChinaVisaFreePage() {
               <div className="text-4xl mb-4">🏨</div>
               <h3 className="font-bold text-gray-800 text-xl mb-3">Accommodation Booking</h3>
               <p className="text-gray-600">
-                Hotel reservation in the transit region (recommended but not always required)
+                Hotel reservation for your stay (recommended but not always required)
               </p>
             </div>
 
@@ -109,7 +109,7 @@ export default function USChinaVisaFreePage() {
               <li>• You're returning to the US directly (not a true transit)</li>
               <li>• Your only destination is China (no onward ticket)</li>
               <li>• You're working or studying in China</li>
-              <li>• You want to stay beyond 144 hours</li>
+              <li>• You want to stay beyond 240 hours</li>
             </ul>
           </div>
         </div>
@@ -118,11 +118,11 @@ export default function USChinaVisaFreePage() {
       {/* Eligible Regions */}
       <section className="py-16 px-6 bg-gray-50">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-gray-800 mb-8">🗺️ Eligible Transit Regions</h2>
+          <h2 className="text-3xl font-bold text-gray-800 mb-8">🗺️ Eligible Ports & Stay Areas</h2>
           
           <div className="bg-white rounded-xl shadow-lg p-8 mb-8">
             <p className="text-gray-700 mb-6 text-lg">
-              US citizens can use 144-hour transit in <strong>20 regions</strong> across China:
+              US citizens can use 240-hour transit via <strong>65 designated ports in 24 provincial-level regions</strong>. Popular entry areas include:
             </p>
 
             <div className="grid md:grid-cols-3 gap-6 mb-8">
@@ -189,7 +189,7 @@ export default function USChinaVisaFreePage() {
 
             <div className="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-lg">
               <p className="text-sm text-gray-700">
-                <strong>💡 Pro Tip:</strong> Shanghai-Jiangsu-Zhejiang is the most popular region for US travelers. You can visit Shanghai, Hangzhou (West Lake), Suzhou (gardens), and more - all within 6 days!
+                <strong>💡 Pro Tip:</strong> Shanghai-Jiangsu-Zhejiang is the most popular region for US travelers. You can visit Shanghai, Hangzhou (West Lake), Suzhou (gardens), and more - all within 10 days!
               </p>
             </div>
           </div>
@@ -208,10 +208,10 @@ export default function USChinaVisaFreePage() {
                 <div>
                   <h3 className="font-bold text-gray-800 text-xl mb-2">Before Departure</h3>
                   <ul className="text-gray-600 space-y-2">
-                    <li>• Book flights with a layover in China (12 hours to 6 days)</li>
+                    <li>• Book flights with a stop in China (up to 10 days)</li>
                     <li>• Print your onward ticket to third country</li>
                     <li>• Have hotel reservation for your stay in China</li>
-                    <li>• Check if your layover city is eligible (see regions above)</li>
+                    <li>• Check that your entry port and stay areas are eligible (see above)</li>
                   </ul>
                 </div>
               </div>
@@ -222,7 +222,7 @@ export default function USChinaVisaFreePage() {
                   <h3 className="font-bold text-gray-800 text-xl mb-2">On the Plane</h3>
                   <ul className="text-gray-600 space-y-2">
                     <li>• Fill out the Arrival Card (Entry Card)</li>
-                    <li>• In "Visit Purpose," write "144-hour transit"</li>
+                    <li>• In "Visit Purpose," write "240-hour transit"</li>
                     <li>• Keep your passport and tickets handy</li>
                   </ul>
                 </div>
@@ -233,9 +233,9 @@ export default function USChinaVisaFreePage() {
                 <div>
                   <h3 className="font-bold text-gray-800 text-xl mb-2">At Immigration</h3>
                   <ul className="text-gray-600 space-y-2">
-                    <li>• Follow signs for "Transit without Visa" or "144-Hour Transit"</li>
+                    <li>• Follow signs for "Transit without Visa" or "240-Hour Transit"</li>
                     <li>• Present: Passport + onward ticket + arrival card</li>
-                    <li>• Tell officer: "I'm using 144-hour visa-free transit"</li>
+                    <li>• Tell officer: "I'm using 240-hour visa-free transit"</li>
                     <li>• They may ask for hotel booking or itinerary</li>
                   </ul>
                 </div>
@@ -247,7 +247,7 @@ export default function USChinaVisaFreePage() {
                   <h3 className="font-bold text-gray-800 text-xl mb-2">Receive Permit & Stay</h3>
                   <ul className="text-gray-600 space-y-2">
                     <li>• Officer issues temporary stay permit</li>
-                    <li>• Valid for 144 hours from entry time</li>
+                    <li>• Valid for up to 240 hours, counted from 00:00 on the day after entry</li>
                     <li>• Keep permit with you at all times in China</li>
                     <li>• Enjoy your time in China! 🎉</li>
                   </ul>
@@ -276,21 +276,21 @@ export default function USChinaVisaFreePage() {
           <div className="space-y-6">
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="font-bold text-gray-800 text-lg mb-2">Can I exit China and re-enter?</h3>
-              <p className="text-gray-600">No. The 144-hour permit is for a single entry only. You cannot leave the transit region and return.</p>
+              <p className="text-gray-600">No. The 240-hour permit is for a single entry only. Once you leave mainland China, that entry is over.</p>
             </div>
 
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="font-bold text-gray-800 text-lg mb-2">Can I travel to other cities in China?</h3>
-              <p className="text-gray-600">Only within the designated transit region. For example, if you enter in Shanghai region, you can visit Shanghai, Hangzhou, Suzhou, and Nanjing - but not Beijing.</p>
+              <p className="text-gray-600">Yes, within the permitted areas of the 24 regions — this is no longer a single-city rule. Some regions are open in full, others only in named cities, so check the official port-and-area table for your route.</p>
             </div>
 
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="font-bold text-gray-800 text-lg mb-2">What if I miss my onward flight?</h3>
-              <p className="text-gray-600">Contact the immigration office immediately. You may need to apply for a regular visa if your delay exceeds 144 hours. Don't overstay!</p>
+              <p className="text-gray-600">Contact the immigration office immediately. You may need to apply for a regular visa if your delay exceeds 240 hours. Don't overstay!</p>
             </div>
 
             <div className="bg-gray-50 rounded-lg p-6">
-              <h3 className="font-bold text-gray-800 text-lg mb-2">Is 144-hour transit guaranteed?</h3>
+              <h3 className="font-bold text-gray-800 text-lg mb-2">Is 240-hour transit guaranteed?</h3>
               <p className="text-gray-600">No. The final decision is at the immigration officer's discretion. Have all documents ready and be prepared for the possibility of visa denial.</p>
             </div>
           </div>
@@ -341,7 +341,7 @@ export default function USChinaVisaFreePage() {
         <div className="max-w-4xl mx-auto text-center">
           <a href="/visa" className="text-blue-400 hover:underline">← Back to Visa Guide</a>
           <p className="text-gray-500 text-sm mt-8">
-            Last updated: April 2026 | Made with ❤️ for US travelers
+            Last updated: January 2027 | Made with ❤️ for US travelers
           </p>
         </div>
       </footer>
