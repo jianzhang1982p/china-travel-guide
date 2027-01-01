@@ -332,9 +332,9 @@ export default function Home() {
       {/* New guides */}
       <section className="wrap">
         <h2>New guides<span className="zh">新指南</span></h2>
-        <p className="intro">Four practical pages for the parts of the trip that actually go
-        wrong: apps, declined cards, transit rules, and planning ten days without exhausting
-        yourself.</p>
+        <p className="intro">Practical pages for the parts of the trip that actually go
+        wrong: apps, declined cards, transit rules, cash fallbacks, and routes worth the
+        train ride.</p>
         <div className="cols">
           <div className="panel">
             <h3>Apps to install before you land</h3>
@@ -361,6 +361,34 @@ export default function Home() {
             <p className="note">Beijing, Xi&rsquo;an and Chengdu by high-speed rail, with the
             reservation windows that make or break the trip.</p>
             <a className="guide-link" href="/itinerary/10-day-china-itinerary">Plan the ten days →</a>
+          </div>
+        </div>
+        <div className="cols">
+          <div className="panel">
+            <h3>DiDi and Amap for foreigners</h3>
+            <p className="note">English ride-hailing with a foreign number and card, and the map
+            that replaces Google Maps.</p>
+            <a className="guide-link" href="/transport/didi-amap-foreigners">Rides and maps →</a>
+          </div>
+          <div className="panel seal-top">
+            <h3>Paying without Alipay or WeChat Pay</h3>
+            <p className="note">Cash rules, foreign-card ATMs and where international cards
+            actually work.</p>
+            <a className="guide-link" href="/payment/pay-in-china-without-alipay-wechat">The cash fallback →</a>
+          </div>
+        </div>
+        <div className="cols">
+          <div className="panel seal-top">
+            <h3>Hainan visa-free entry</h3>
+            <p className="note">81 countries, 30 days, Hainan only — and the Guangzhou transfer
+            route from February 2027.</p>
+            <a className="guide-link" href="/visa/hainan-visa-free-entry">Hainan rules →</a>
+          </div>
+          <div className="panel">
+            <h3>Chongqing + Zhangjiajie route</h3>
+            <p className="note">Neon mountain city to Avatar peaks in about two hours by train,
+            over five days.</p>
+            <a className="guide-link" href="/itinerary/chongqing-zhangjiajie-route">Plan the route →</a>
           </div>
         </div>
       </section>
