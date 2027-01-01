@@ -73,11 +73,12 @@ export default function Home() {
             <div className="row">
               <div className="when">Before you fly</div>
               <h3>Visa-free entry<span className="zh">免签入境</span></h3>
-              <p>China offers visa-free entry for citizens of <b>30+ countries</b>, plus <b>144-hour
-              transit visa-free</b> for 54 countries. Singapore, Thailand, Malaysia, Japan, Brunei,
-              UAE, Qatar and more can enter without a visa for 15–90 days; citizens of 54 countries
-              (US, UK, EU, Canada, Australia, etc.) can transit visa-free for up to 6 days.
-              <a href="/visa"> Read the full visa guide →</a></p>
+              <p>Many passports now enter China visa-free for up to 30 days, and citizens of
+              <b> 57 countries</b> (US, UK, Canada, Australia, most of Europe and more) can use
+              <b> 240-hour visa-free transit</b> — up to 10 days — on a genuine route to a third
+              country.
+              <a href="/visa"> Read the full visa guide →</a> ·
+              <a href="/visa/240-hour-visa-free-transit"> 240-hour transit explained →</a></p>
             </div>
             <div className="row">
               <div className="when">At home, once</div>
@@ -325,6 +326,42 @@ export default function Home() {
               <tr><td>Taxi</td><td>When Didi is unavailable</td><td>Rarely</td><td>Cash / WeChat</td></tr>
             </tbody>
           </table>
+        </div>
+      </section>
+
+      {/* New guides */}
+      <section className="wrap">
+        <h2>New guides<span className="zh">新指南</span></h2>
+        <p className="intro">Four practical pages for the parts of the trip that actually go
+        wrong: apps, declined cards, transit rules, and planning ten days without exhausting
+        yourself.</p>
+        <div className="cols">
+          <div className="panel">
+            <h3>Apps to install before you land</h3>
+            <p className="note">Alipay, WeChat, Amap, DiDi, Trip.com, 12306 and offline
+            translation — installed and verified at home, in the right order.</p>
+            <a className="guide-link" href="/apps/china-travel-apps">The app checklist →</a>
+          </div>
+          <div className="panel seal-top">
+            <h3>Alipay foreign card not working?</h3>
+            <p className="note">The five causes of a decline, in the order to check them, plus
+            the backups that keep your evening moving.</p>
+            <a className="guide-link" href="/payment/alipay-foreign-card-not-working">Fixes in order →</a>
+          </div>
+        </div>
+        <div className="cols">
+          <div className="panel seal-top">
+            <h3>240-hour visa-free transit</h3>
+            <p className="note">57 countries, 65 ports, 10 days — and the third-country rule
+            that decides whether your route qualifies.</p>
+            <a className="guide-link" href="/visa/240-hour-visa-free-transit">Transit rules explained →</a>
+          </div>
+          <div className="panel">
+            <h3>10-day first-trip itinerary</h3>
+            <p className="note">Beijing, Xi&rsquo;an and Chengdu by high-speed rail, with the
+            reservation windows that make or break the trip.</p>
+            <a className="guide-link" href="/itinerary/10-day-china-itinerary">Plan the ten days →</a>
+          </div>
         </div>
       </section>
 

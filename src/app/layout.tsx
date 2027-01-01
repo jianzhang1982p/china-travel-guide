@@ -92,6 +92,8 @@ export default function RootLayout({
             <a href="/payment/wechat-pay-foreigners">WeChat Pay</a>
             <a href="/internet/best-esim-for-china">eSIM</a>
             <a href="/transport/high-speed-rail-booking">High-speed rail</a>
+            <a href="/apps/china-travel-apps">Apps</a>
+            <a href="/itinerary/10-day-china-itinerary">10-day itinerary</a>
           </nav>
         </header>
         {children}
@@ -103,7 +105,7 @@ export default function RootLayout({
             <a href="/disclaimer">Disclaimer</a>
             <a href="mailto:feedback@thechinatravelguide.com">feedback@thechinatravelguide.com</a>
           </nav>
-          <span>China Travel Guide — written from Hainan, updated December 2026</span>
+          <span>China Travel Guide — written from Hainan, updated January 2027</span>
         </footer>
         <Analytics />
       </body>
